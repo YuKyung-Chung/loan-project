@@ -21,7 +21,7 @@ public class Counsel extends BaseEntity{
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(nullable = false, updatable = false)
+    @Column(nullable = false, updatable = false, columnDefinition = "bigint COMMENT '상담ID'")
     private Long counselId;
 
     @Column(nullable = false, columnDefinition = "datetime COMMENT '신청일자'")
